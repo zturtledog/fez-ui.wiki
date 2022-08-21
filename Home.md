@@ -4,9 +4,9 @@ Welcome to the I_AM_UI wiki!
 ## about
 a ui library for p5.js
 
-it is greatly sugested to use the much more versitile and efficient i-am-ui-new.js.
-
-please note that the new version is vastly different from the old version.
+Please note that this wki is for the new version not the legacy one.\
+for the legacy one, see [How to I_AM_UI_OLD](https://github.com/zturtledog/I_AM_UI/blob/main/How_To_Use_I_AM_UI.md).\
+Also please note that the legacy version is garbage.
 
 ## a list of features:
 ### util
