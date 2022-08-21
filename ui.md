@@ -102,7 +102,8 @@ function draw() {
 
 ## onelinetext
 onelinetext is the equivelent of createInput, however onelinetext is easily styled unlike createInput.\
-onelinetext unlike other i-am-ui features, takes its form as a class and not a function.
+onelinetext unlike other i-am-ui features, takes its form as a class and not a function.\
+It also uses a set list of keyboard charecters that can be typed, to change this list change the global `keys`
 
 onelinetext takes the arguments `(init, x, y, s)` into its constructor.\
 `init` is the inital value of the text box.\
