@@ -71,10 +71,10 @@ slider2d takes `(v, x, y, w, h, mw, fw, mh, fh, r, g)` as arguments.\
 
 #### example
 ```js
-let sldr2d;
+let sldr2d = { x: 0, y: 0 };
 function draw() {
     background(220);
-    sldr2d = slider2d(sldr2d,10,10,50,0,20);
+    srtst2d = slider2d(srtst2d, 70, 120, 100, 100, 0, 20, 0, 22, false, 1);
 
     uiupd();
 }
