@@ -1,7 +1,7 @@
 ## mobile
-i-am-ui-new is mobile compatable with exeption of onelinetext _(i can't get the keyboard to popup)_
+fez is mobile compatible with the exception of onelinetext _(i can't get the keyboard to popup)_
 
-in order to i-am-ui on mobile you may need to change some things:
+in order to fez on mobile you may need to change some things:
 
 ### html
 you need to add this meta tag under head tag.
@@ -23,7 +23,7 @@ html, body {
 ```
 
 ### js
-doing the above will disabe the normal mouse behavior, so we must re-add it like this:
+doing the above will disable the normal mouse behavior, so we must re-add it like this:
 ```js
 document.addEventListener("touchmove",(e) => {},
   { passive: false }
