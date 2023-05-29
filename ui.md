@@ -1,5 +1,6 @@
 # ui
-all examples assume that setup was called as normal and that a canvas was created.
+all examples assume that setup was called as normal and that a canvas was created.\
+note that these examples are untested but should still work fine
 
 ## button
 The button is a button.
@@ -19,17 +20,17 @@ function draw() {
 ```
 
 ## vslider
-The verticle slider is exactly what it sounds like.
+The vertical slider is exactly what it sounds like.
 
 vslider takes `(v, x, y, h, m, f, r, g)` as arguments.\
-`v` is the previus value of the slider,\
+`v` is the previous value of the slider,\
 `m` and `f` are the values the slider maps to.\
 `r` tells the function that you don't want to render in the default style.\
 `g` is the gridlock increment, if specified, when holding ctrl, `v` will snap to a grid.
 
 #### example
 ```js
-let vsldr;
+let vsldr = 0;
 function draw() {
     background(220);
     vsldr = vslider(vsldr,10,10,50,0,20);
@@ -42,7 +43,7 @@ function draw() {
 The slider is a slider, similar in nature to the DOM slider.
 
 slider takes `(v, x, y, w, m, f, r, g)` as arguments.\
-`v` is the previus value of the slider,\
+`v` is the previous value of the slider,\
 `m` and `f` are the values the slider maps to.\
 `r` tells the function that you don't want to render in the default style.\
 `g` is the gridlock increment, if specified, when holding ctrl, `v` will snap to a grid.
@@ -64,7 +65,7 @@ The 2d slider is a slider that instead of one, has two dimensions.
 this form of the slider returns `{x,y}`
 
 slider2d takes `(v, x, y, w, h, mw, fw, mh, fh, r, g)` as arguments.\
-`v` is the previus value of the slider,\
+`v` is the previous value of the slider,\
 `mw, fw, mh, fh` are the values the slider maps to.\
 `r` tells the function that you don't want to render in the default style.\
 `g` is the gridlock increment, if specified, when holding ctrl, `v` will snap to a grid.
@@ -75,6 +76,28 @@ let sldr2d = { x: 0, y: 0 };
 function draw() {
     background(220);
     srtst2d = slider2d(srtst2d, 70, 120, 100, 100, 0, 20, 0, 22, false, 1);
+
+    uiupd();
+}
+```
+
+## draggable
+a draggable element.
+
+draggable returns `{x,y,drive}`
+`drive` is true if the draggable is being dragged
+
+draggable takes `(v, w, h)` as arguments.\
+`v` is the previous value of the draggable,\
+`w, h` are the width and height of the draggable area
+
+#### example
+```js
+let drag = { x: 0, y: 0 };
+function draw() {
+    background(220);
+    drag = draggable(drag, 20, 20);
+    rect(drag.x, drag.y, 20)
 
     uiupd();
 }
