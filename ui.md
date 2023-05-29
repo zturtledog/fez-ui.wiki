@@ -84,7 +84,7 @@ function draw() {
 ## draggable
 a draggable element.
 
-draggable returns `{x,y,drive}`
+draggable returns `{x,y,drive}`\
 `drive` is true if the draggable is being dragged
 
 draggable takes `(v, w, h)` as arguments.\
