@@ -1,13 +1,17 @@
-# fez-ui
-Welcome to the fez-ui wiki!/
-henceforth referred to a fez
-
 ## about
 a ui library for p5.js
 
-Please note that this wiki is for the new version not the legacy one.\
-for the legacy one, see [How to I_AM_UI_OLD](https://github.com/zturtledog/fez-ui/blob/main/How_To_Use_I_AM_UI_OLD.md).\
-Also please note that the legacy version is garbage. (to be safe just don't use it)
+it is greatly sugested to use the much more versitile and efficient i-am-ui-new.js.
+
+please note that the new version is vastly different from the old version.\
+all acessibily such as tts or tactile response is not included.
+
+library can be used with jsdelivr: 
+```html
+<script src="https://cdn.jsdelivr.net/gh/zturtledog/fez-ui/i-am-ui-new.js"></script>
+```
+
+#### [live example](https://editor.p5js.org/the.spiderminecart/full/PeLTnsMH5)
 
 ## a list of features:
 ### util
@@ -22,14 +26,24 @@ gridlock
 [slider2d](https://github.com/zturtledog/fez-ui/wiki/ui#slider2d)\
 [onelinetext](https://github.com/zturtledog/fez-ui/wiki/ui#onelinetext)\
 [checkbox](https://github.com/zturtledog/fez-ui/wiki/ui#checkbox)
+[draggable](https://github.com/zturtledog/fez-ui/wiki/ui#draggable)
 
 ### gui
 hyperect\
 centeredtext
 
-## comming someday
+### kpi
+kpi is an updated input system that makes it easier to handle key input\
+keydown\
+keytapd
+
+## coming someday (maybe) 
+*(feature creep be like)*\
 colorpicker\
-draggables    --a window like structure that can be dragged(offset can be applied)
+graphics portals  -- a hole in the scene to another graphics instance (a wrapper of p5.Graphics)\
+survansii support -- a type of string formating\
+graphs            -- like with equations and things.\
+theme systems     -- a way of managing color themes
 
 ## getting started
 
@@ -39,8 +53,10 @@ it is important to put `uiupd()` at the end of your draw function
 like this:
 ```js
 function draw() {
+  background(220);
+
   //your code here!
   
-  uiupd()
+  uiupd();
 }
 ```
